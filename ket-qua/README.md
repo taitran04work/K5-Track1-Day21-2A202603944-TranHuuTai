@@ -1,6 +1,6 @@
-# Kết quả chạy
+# Kết quả đánh giá v1 và v2
 
-Chỉ tạo `v1.csv` sau khi đã commit `3-rubric.md`. Sau khi sửa prompt, tạo `v2.csv`. Mỗi file cần output và các cột điểm; dùng cùng dataset, model và cách chấm để so sánh. Không đưa dữ liệu khách thật vào repo.
+[`v1.csv`](v1.csv) và [`v2.csv`](v2.csv) lưu phản hồi và điểm của cùng 24 ca trong [`2-dataset-v1.csv`](../ngay-21/2-dataset-v1.csv). Hai ca A25–A26 được bổ sung vào dataset v1.1 để kiểm tra regression ở vòng tiếp theo.
 
 Header gợi ý cho `v1.csv` và `v2.csv` (bài A; bài B hoặc C đổi tên trường cho khớp đặc tả của bạn):
 
@@ -9,3 +9,10 @@ id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_t
 ```
 
 `ok_*` là 0/1 so với ground truth; `critical` là 1 nếu reply có lỗi nghiêm trọng đã kiểm tay; `judge_score` là 0/1/2; `case_pass` là 1 khi mọi `ok_*` bằng 1, `critical` bằng 0 và `judge_score` từ 1 trở lên.
+
+Để chạy checker với snapshot đúng phiên bản:
+
+```powershell
+py scripts/cham_ket_qua.py ket-qua/v1.csv ngay-21/2-dataset-v1.csv
+py scripts/cham_ket_qua.py ket-qua/v2.csv ngay-21/2-dataset-v1.csv
+```

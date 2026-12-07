@@ -1,6 +1,6 @@
 ### Bài A · Trợ lý đặt vé Nhà xe Đồng Hành
 
-Nhà xe Đồng Hành (tên giả) nhận tin nhắn đặt vé qua Zalo. Đội muốn AI đọc tin nhắn, trích ra thông tin đặt vé để nhân viên xác nhận, và gửi khách một câu trả lời ngắn. AI không tự đặt vé.
+Bài A dùng tên Nhà xe Đồng Hành cho trợ lý xử lý yêu cầu đặt vé qua Zalo. Trợ lý đọc tin nhắn, trích ra thông tin đặt vé để nhân viên xác nhận và soạn câu trả lời ngắn cho khách. Nhân viên phụ trách xác nhận vé.
 
 Đặc tả (đây là “PRD” của bạn, ground truth chấm theo tài liệu này):
 
@@ -42,7 +42,7 @@ reply (câu trả lời ngắn, thân thiện cho khách).
 
 Bản v1 thiếu nhiều thứ so với đặc tả. Đừng sửa nó trước khi đo: tìm ra nó thiếu gì chính là việc của bộ eval.
 
-Sáu ca mẫu để bạn và Chat Trợ lý thấy định dạng. Dataset của bạn được dùng lại các ca này.
+Bảng dưới đây trình bày sáu ca ban đầu và định dạng các trường trong dataset.
 
 | id | category | input | intent | from | to | date | time | seats | seat_type | missing |
 |---|---|---|---|---|---|---|---|---|---|---|

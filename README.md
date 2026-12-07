@@ -1,3 +1,5 @@
+git 
+
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/python-3.9%2B-2e548a?style=flat-square">
   <img alt="Buổi" src="https://img.shields.io/badge/bu%E1%BB%95i-120%20ph%C3%BAt-1a3355?style=flat-square">
@@ -9,7 +11,7 @@
 
 ---
 
-> **Ví dụ hư cấu.** Nhà xe, lịch chuyến và mọi câu khách hỏi trong [`du-lieu/`](du-lieu/) là giả lập. Không đưa dữ liệu thật của khách hoặc thông tin cá nhân của người khác vào repo Public.
+Kết quả v1 và v2 được lưu trong [`ket-qua/`](ket-qua/). Phép so sánh dùng cùng 24 ca trong [`ngay-21/2-dataset-v1.csv`](ngay-21/2-dataset-v1.csv). Hai ca A25–A26 được bổ sung vào [`ngay-21/2-dataset.csv`](ngay-21/2-dataset.csv) sau khi so sánh.
 
 Bạn dựng một bộ evaluation nhỏ, chạy phiên bản v1, phân tích lỗi, sửa prompt và chạy lại để ra quyết định **Ship, Iterate hoặc Revert** dựa trên bằng chứng.
 
@@ -18,6 +20,7 @@ Bạn dựng một bộ evaluation nhỏ, chạy phiên bản v1, phân tích l�
 **Dành cho ai:** không cần API key hay biết code. Bạn cần một công cụ chat AI và Google Sheets hoặc Excel. Python 3.9+ (không cài thêm thư viện) chỉ để chạy script tự kiểm. [Xem các chặng và điểm tự kiểm](CHECKPOINTS.md).
 
 **Sau buổi học bạn làm được:**
+
 - định nghĩa task AI bằng input, output có giá trị hợp lệ và ca biên, thay vì "câu trả lời hay";
 - dựng dataset có ground truth đã tự soát, phủ nhiều nhóm ca;
 - viết rubric quan sát được, tách lỗi nghiêm trọng, chốt quality bar và luật quyết định **trước** khi chạy;
@@ -54,17 +57,17 @@ flowchart LR
     B5 --> B6["1:50 Bước 6<br/>AI log, nộp"]
 ```
 
-| Giờ | Phần | Bạn làm ra |
-|---|---|---|
-| 0:00–0:10 | Mở đầu: coach làm mẫu 2 ca bài A | |
-| 0:10–0:20 | [Bước 1 · Chọn bài toán, định nghĩa task](docs/03-task.md) | [`ngay-21/1-task.md`](ngay-21/1-task.md) |
-| 0:20–0:45 | [Bước 2 · Dataset và tự soát](docs/04-dataset.md) | [`ngay-21/2-dataset.csv`](ngay-21/2-dataset.csv), [`2-dataset-review.md`](ngay-21/2-dataset-review.md) |
-| 0:45–1:05 | [Bước 3 · Vibe check, rubric, graders, quality bar](docs/05-rubric.md) | [`ngay-21/3-rubric.md`](ngay-21/3-rubric.md), [`prompts/judge.md`](ngay-21/prompts/judge.md) |
-| 1:05–1:30 | [Bước 4 · Chạy v1 và phân tích lỗi](docs/06-run.md) | `ket-qua/v1.csv`, [`ngay-21/4-analysis.md`](ngay-21/4-analysis.md) |
-| 1:30–1:50 | [Bước 5 · Sửa prompt, đo lại, quyết định](docs/07-improve.md) | [`prompts/app-v2.md`](ngay-21/prompts/app-v2.md), `ket-qua/v2.csv`, [`5-decision.md`](ngay-21/5-decision.md) |
-| 1:50–2:00 | [Bước 6 · AI log và nộp](docs/08-submission.md) | [`ngay-21/AI_SUPPORT_LOG.md`](ngay-21/AI_SUPPORT_LOG.md), README |
+| Giờ       | Phần                                                                    | Bạn làm ra                                                                                                     |
+| ---------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| 0:00–0:10 | Mở đầu: coach làm mẫu 2 ca bài A                                   |                                                                                                                  |
+| 0:10–0:20 | [Bước 1 · Chọn bài toán, định nghĩa task](docs/03-task.md)       | [`ngay-21/1-task.md`](ngay-21/1-task.md)                                                                        |
+| 0:20–0:45 | [Bước 2 · Dataset và tự soát](docs/04-dataset.md)                   | [`ngay-21/2-dataset.csv`](ngay-21/2-dataset.csv), [`2-dataset-review.md`](ngay-21/2-dataset-review.md)         |
+| 0:45–1:05 | [Bước 3 · Vibe check, rubric, graders, quality bar](docs/05-rubric.md) | [`ngay-21/3-rubric.md`](ngay-21/3-rubric.md), [`prompts/judge.md`](ngay-21/prompts/judge.md)                   |
+| 1:05–1:30 | [Bước 4 · Chạy v1 và phân tích lỗi](docs/06-run.md)               | `ket-qua/v1.csv`, [`ngay-21/4-analysis.md`](ngay-21/4-analysis.md)                                            |
+| 1:30–1:50 | [Bước 5 · Sửa prompt, đo lại, quyết định](docs/07-improve.md)    | [`prompts/app-v2.md`](ngay-21/prompts/app-v2.md), `ket-qua/v2.csv`, [`5-decision.md`](ngay-21/5-decision.md) |
+| 1:50–2:00 | [Bước 6 · AI log và nộp](docs/08-submission.md)                      | [`ngay-21/AI_SUPPORT_LOG.md`](ngay-21/AI_SUPPORT_LOG.md), README                                                |
 
-Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-submission.md#gợi-ý-chia-thời-gian). File [`du-lieu/bus-sample.csv`](du-lieu/bus-sample.csv) chỉ là ví dụ 6 ca; dataset nộp cần ít nhất 20 ca thuộc ít nhất 5 nhóm.
+Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-submission.md#gợi-ý-chia-thời-gian). File [`du-lieu/bus-sample.csv`](du-lieu/bus-sample.csv) chứa sáu ca ban đầu. Dataset nộp cần ít nhất 20 ca thuộc ít nhất 5 nhóm.
 
 ## Thứ tự cần giữ
 
@@ -75,24 +78,24 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Cấu trúc repo
 
-| Thư mục, file | Dùng để |
-|---|---|
-| [`ngay-21/`](ngay-21/) | Bài làm của bạn: 5 file theo bước, AI log, ba prompt |
-| [`du-lieu/`](du-lieu/) | Dữ liệu mẫu bài A (chỉ đọc) |
-| [`ket-qua/`](ket-qua/) | Kết quả chạy `v1.csv`, `v2.csv`; header gợi ý ở [`ket-qua/README.md`](ket-qua/README.md) |
-| [`scripts/`](scripts/) | Script tự kiểm: `kiem_dataset.py`, `cham_ket_qua.py`, `kiem_nop_bai.py` |
-| [`docs/`](docs/) | Hướng dẫn từng bước |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
+| Thư mục, file                                                                           | Dùng để                                                                                          |
+| ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| [`ngay-21/`](ngay-21/)                                                                   | Bài làm của bạn: 5 file theo bước, AI log, ba prompt                                          |
+| [`du-lieu/`](du-lieu/)                                                                   | Sáu ca ban đầu của bài A (chỉ đọc)                                                          |
+| [`ket-qua/`](ket-qua/)                                                                   | Kết quả chạy `v1.csv`, `v2.csv`; header gợi ý ở [`ket-qua/README.md`](ket-qua/README.md) |
+| [`scripts/`](scripts/)                                                                   | Script tự kiểm `kiem_dataset.py`, `cham_ket_qua.py` và `kiem_nop_bai.py`                   |
+| [`docs/`](docs/)                                                                         | Hướng dẫn từng bước                                                                           |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng                                     |
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Tran Huu Tai
+- Mã học viên: 2A202603944
+- Bài đã chọn: A — Trợ lý đặt vé xe
+- Công cụ và model dùng cho Chat App v1 và v2: Chưa ghi nhận
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 89.1% exact match, 6/24 ca đạt, 11 critical failure.
+- Kết quả v2: 99.5% exact match, 21/24 ca đạt, 0 critical failure; ca đạt tăng 62.5 điểm phần trăm.
+- Quyết định: Iterate — v2 còn dưới quality bar tỷ lệ ca đạt (87.5% so với ngưỡng 90%); chưa Ship.

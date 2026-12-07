@@ -9,7 +9,8 @@ dataset (input + expected) → App v1 → actual output → graders (công thứ
 Chạy v1:
 
 1. Mở Chat App mới, dán prompt v1. Lưu nguyên văn prompt vào `ngay-21/prompts/app-v1.md`.
-2. Gửi input theo lô, mỗi lô 8–10 ca, kèm tin nhắn này:
+2. Đóng băng dataset dùng cho phép so sánh trước khi chạy, ví dụ lưu snapshot thành `ngay-21/2-dataset-v1.csv`. Không sửa snapshot sau khi đã thu output; nếu phát hiện ground truth sai, ghi lại thay đổi và tạo version mới.
+3. Gửi input theo lô, mỗi lô 8–10 ca, kèm tin nhắn này:
 
 ```text
 Dưới đây là các tin nhắn khách, mỗi tin có id. Xử lý TỪNG tin độc lập theo đúng hướng dẫn ở trên,
@@ -20,7 +21,7 @@ Bọc mọi trường chữ trong dấu ngoặc kép. Không giải thích thêm
 [dán các dòng: id | input]
 ```
 
-3. Gộp kết quả các lô thành `ket-qua/v1.csv`, dùng header mẫu trong [ket-qua/README.md](../ket-qua/README.md). Khi import vào Google Sheets, bỏ chọn “Convert text to numbers, dates, and formulas” (hoặc định dạng các cột date, time là Plain text) để ngày và giờ được so như chuỗi. Đặt cạnh dataset trong một sheet (cùng thứ tự id, hoặc dùng VLOOKUP theo id).
+4. Gộp kết quả các lô thành `ket-qua/v1.csv`, dùng header mẫu trong [ket-qua/README.md](../ket-qua/README.md). Khi import vào Google Sheets, bỏ chọn “Convert text to numbers, dates, and formulas” (hoặc định dạng các cột date, time là Plain text) để ngày và giờ được so như chuỗi. Đặt cạnh snapshot dataset trong một sheet (cùng thứ tự id, hoặc dùng VLOOKUP theo id).
 
 Chấm:
 
@@ -60,4 +61,4 @@ Tránh: báo cáo một con số trung bình; gọi tên nhóm lỗi mà không 
 
 Xong khi: `ket-qua/v1.csv` có đủ cột điểm; `ngay-21/4-analysis.md` có bảng điểm theo tiêu chí và theo nhóm, số lỗi nghiêm trọng, ít nhất 3 nhóm lỗi kèm mã ca, kết quả kiểm Giám khảo (khớp x/8), và so với quality bar: v1 qua hay chưa.
 
-**Tự kiểm (bài A):** `python3 scripts/cham_ket_qua.py ket-qua/v1.csv` in độ chính xác từng trường, các reply chứa từ khóa cấm và số ca đạt phần tự động. Dùng để đối chiếu với bảng tính của bạn; reply vẫn chấm theo rubric và Giám khảo.
+**Tự kiểm (bài A):** `python3 scripts/cham_ket_qua.py ket-qua/v1.csv ngay-21/2-dataset-v1.csv` in độ chính xác từng trường, các reply chứa từ khóa nghi vấn và số ca đạt phần tự động. Dùng snapshot đúng phiên bản; sau khi dataset được mở rộng, không chấm run cũ với dataset mới hơn. Reply vẫn cần adjudicate critical failure theo ngữ cảnh, rồi chấm theo rubric và Giám khảo.

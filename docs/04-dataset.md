@@ -20,7 +20,7 @@ Tự hỏi:
 Prompt với AI (Chat Trợ lý, cùng chat với Bước 1):
 
 ```text
-Based on the Task Definition above (and these sample cases: [dán 6 ca mẫu nếu làm bài A]):
+Based on the Task Definition above (and these reference cases: [dán 6 ca ban đầu nếu làm bài A]):
 
 Act as an Evaluation Dataset Designer. Help me create a high-quality evaluation dataset.
 

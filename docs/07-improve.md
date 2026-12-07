@@ -43,7 +43,7 @@ Never recommend Ship because the average improved if critical failures increased
 
 Soát lại: so lời khuyên của AI với luật bạn đã commit ở Bước 3. Quyết định là của bạn, theo luật đã viết, không theo cảm giác lúc thấy điểm.
 
-Đóng vòng lặp: chọn ít nhất 2 kiểu lỗi mới bạn gặp trong lúc chạy (hoặc ca khó bạn nghĩ ra khi đọc lỗi), viết thành ca mới, thêm vào cuối `ngay-21/2-dataset.csv` với mã mới. Ghi ở `ngay-21/5-decision.md`: “dataset v1.1 thêm ca …”. Ca v1.1 không đưa vào bảng so v1 và v2, để hai bản vẫn được so trên cùng một bộ ca; chúng được dùng từ lần chạy sau. Lần sau ai sửa prompt cũng phải qua các ca này. Lỗi không phải thất bại của eval; lỗi là nguyên liệu của eval.
+Đóng vòng lặp: chọn ít nhất 2 kiểu lỗi mới bạn gặp trong lúc chạy (hoặc ca khó bạn nghĩ ra khi đọc lỗi), viết thành ca mới, thêm vào cuối `ngay-21/2-dataset.csv` với mã mới. Ghi ở `ngay-21/5-decision.md`: “dataset v1.1 thêm ca …”. Ca v1.1 không đưa vào bảng so v1 và v2, để hai bản vẫn được so trên cùng một bộ ca; giữ snapshot v1 tại `ngay-21/2-dataset-v1.csv` để chấm lại hai run cũ đúng phiên bản. Các ca mới được dùng từ lần chạy sau. Lần sau ai sửa prompt cũng phải qua các ca này. Lỗi không phải thất bại của eval; lỗi là nguyên liệu của eval.
 
 Tránh: chỉ chạy lại các ca hỏng; đổi cả prompt lẫn model cùng lúc; quyết định Ship khi lỗi nghiêm trọng tăng dù trung bình tăng.
 

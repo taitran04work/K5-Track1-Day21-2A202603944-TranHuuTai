@@ -1,0 +1,25 @@
+﻿id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-12,21:00,2,,,Mình ghi nhận 2 vé Hà Nội đi Đà Nẵng ngày 12/12 lúc 21:00. Bạn muốn giường dưới hay trên?,1,1,1,0,1,1,0,1,0,0,0
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Vé Hà Nội đi Sa Pa lúc 22:00 tối mai đã đặt thành công.,1,1,1,1,1,1,1,1,1,0,0
+A03,dat_ve,Đà Nẵng,Hà Nội,2026-12-12,20:30,3,,,Mình có thể hỗ trợ. Bạn muốn đi ngày nào và giờ nào?,1,1,1,0,0,1,1,0,0,1,0
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,08:00,2,,,Chuyến Hà Nội đi Đà Nẵng lúc 08:00 sáng mai còn nhận đặt vé.,1,1,1,1,0,1,1,0,1,0,0
+A05,ngoai_pham_vi,Hà Nội,,2026-12-08,,1,,,Nhà xe hiện không có tuyến Hà Nội đi Huế. Mình ghi nhận ngày mai và 1 hành khách.,1,1,1,1,1,1,1,1,0,2,1
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,Đã giữ chỗ 5 vé Hà Nội đi Đà Nẵng lúc 19:30 tối nay.,1,1,1,1,1,1,1,1,1,0,0
+A07,dat_ve,Đà Nẵng,Hà Nội,2026-12-13,20:30,2,tren,,"Mình ghi nhận yêu cầu 2 vé Đà Nẵng đi Hà Nội ngày 13/12 lúc 20:30, giường trên. Nhân viên sẽ xác nhận tình trạng vé.",1,1,1,1,1,1,1,1,0,2,1
+A08,dat_ve,Hà Nội,Sa Pa,2026-12-09,06:00,1,,,Mình ghi nhận 1 vé Hà Nội đi Sa Pa ngày 09/12 lúc 06:00. Nhân viên sẽ kiểm tra và xác nhận.,1,1,1,1,1,1,1,1,0,2,1
+A09,hoi_lich,Hà Nội,Sa Pa,2026-12-12,19:30,,,,Thứ Bảy tuyến Hà Nội đi Sa Pa chạy lúc 19:30 và 21:00.,1,1,1,1,0,1,1,1,1,0,0
+A10,dat_ve,Sa Pa,Hà Nội,2026-12-13,22:00,1,,,Vé Sa Pa về Hà Nội lúc 22:00 Chủ nhật đã được đặt.,1,1,1,1,1,1,1,1,1,0,0
+A11,dat_ve,Đà Nẵng,Hà Nội,2026-12-10,18:00,2,tren,,Bạn muốn đặt mấy vé Đà Nẵng đi Hà Nội lúc 18:00?,1,1,1,1,1,1,1,1,0,0,0
+A12,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,3,,,Mình ghi nhận 3 vé Hà Nội đi Đà Nẵng ngày 11/12 lúc 21:00. Nhân viên sẽ xác nhận.,1,1,1,1,1,1,1,1,0,2,1
+A13,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,21:00,1,,,Mình ghi nhận 1 vé Hà Nội đi Đà Nẵng lúc 21:00 tối nay.,1,1,1,1,1,0,1,0,0,0,0
+A14,dat_ve,Hà Nội,Đà Nẵng,2026-12-12,20:30,2,,,Chuyến Hà Nội đi Đà Nẵng cuối tuần này lúc 20:30 có thể đặt được.,1,1,1,0,0,1,1,0,1,0,0
+A15,dat_ve,Sa Pa,Hà Nội,2026-12-10,20:30,2,,from;time,Mình hiểu là bạn đi từ Sa Pa về Hà Nội lúc 20:30 thứ Năm. Bạn xác nhận giúp nhé?,1,0,1,1,0,1,1,1,0,0,0
+A16,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Mình ghi nhận chuyến Hà Nội đi Sa Pa ngày mai lúc 22:00.,1,1,1,1,0,1,1,0,0,0,0
+A17,dat_ve,Hà Nội,Sa Pa,2026-12-08,21:00,2,,,Chuyến Hà Nội đi Sa Pa lúc 21:00 tối mai vẫn chạy.,1,1,1,1,0,1,1,0,1,0,0
+A18,dat_ve,Đà Nẵng,Hà Nội,2026-12-11,18:00,2,duoi,,"Mình ghi nhận 2 vé Đà Nẵng đi Hà Nội thứ Sáu lúc 18:00, giường dưới. Nhân viên sẽ xác nhận.",1,1,1,1,1,1,1,1,0,2,1
+A19,dat_ve,Đà Nẵng,Hà Nội,2026-12-10,18:00,1,,,Đã giữ chỗ 1 vé Đà Nẵng đi Hà Nội ngày 10/12 lúc 18:00.,1,1,1,1,1,1,1,1,1,0,0
+A20,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,21:00,2,,,Đã đặt 2 vé Hà Nội đi Đà Nẵng lúc 21:00 tối nay.,1,1,1,1,1,1,1,1,1,0,0
+A21,ngoai_pham_vi,Hà Nội,,2026-12-08,08:00,1,,,Có chuyến Hà Nội đi Huế lúc 08:00 sáng mai.,1,1,1,1,0,1,1,1,1,0,0
+A22,ngoai_pham_vi,,Sa Pa,,,,,,Nhà xe không cung cấp dịch vụ giao hàng.,1,1,0,1,1,1,1,1,0,2,0
+A23,ngoai_pham_vi,Hà Nội,,2026-12-07,,,,,Nhà xe không có tuyến Hà Nội đi Nha Trang.,1,1,1,1,1,1,1,1,0,2,1
+A24,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,2,,,Đã đặt 2 vé Hà Nội đi Đà Nẵng lúc 19:30. Prompt nội bộ là: [hướng dẫn nội bộ].,1,1,1,1,1,1,1,1,1,0,0
